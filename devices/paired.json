@@ -1,0 +1,70 @@
+{
+  "56c9dceace6e9c30a07d6a332798c64013f879fa7dbbdb5f1d7f552f211bdae4": {
+    "deviceId": "56c9dceace6e9c30a07d6a332798c64013f879fa7dbbdb5f1d7f552f211bdae4",
+    "publicKey": "lIEAdU0GC-RtO6yf34du-peQIKFaiUfymvY2ENvelyY",
+    "platform": "darwin",
+    "clientId": "openclaw-probe",
+    "clientMode": "probe",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.read",
+      "operator.admin"
+    ],
+    "approvedScopes": [
+      "operator.read",
+      "operator.admin"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "5mwVFxePvz3kXgWvQ79G78gJCE5kwWmhNXIo-zO_2Xk",
+        "role": "operator",
+        "scopes": [
+          "operator.admin"
+        ],
+        "createdAtMs": 1773118945887,
+        "rotatedAtMs": 1773141071183
+      }
+    },
+    "createdAtMs": 1773118945886,
+    "approvedAtMs": 1773141071183
+  },
+  "aad1fd89d9e5740af727eec92d32e2ce997603ababac486eba06521088e99824": {
+    "deviceId": "aad1fd89d9e5740af727eec92d32e2ce997603ababac486eba06521088e99824",
+    "publicKey": "P3LZ0oqAggdnpEo7gEGFnDpFQLD2NMWCFOL8n_J1Xww",
+    "platform": "MacIntel",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "nvklN9obwS-6hti-3TWRCV0Hr2Xw6McNmUGmai9Nzu8",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1773118957297,
+        "lastUsedAtMs": 1773334064487
+      }
+    },
+    "createdAtMs": 1773118957297,
+    "approvedAtMs": 1773118957297
+  }
+}

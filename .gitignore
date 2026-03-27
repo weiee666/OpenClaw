@@ -1,0 +1,15 @@
+# 凭证与认证
+credentials/
+identity/device-auth.json
+agents/main/agent/auth-profiles.json
+
+# 会话与日志
+agents/main/sessions/
+logs/
+
+# 备份文件
+*.bak
+*.bak.*
+
+# 媒体文件
+media/
